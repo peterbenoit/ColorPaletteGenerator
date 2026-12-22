@@ -22,13 +22,13 @@
 		"vue": "^3.4.37"
 	},
 	"devDependencies": {
-		"@vitejs/plugin-vue": "^5.1.2",
+		"@vitejs/plugin-vue": "^5.2.4",
 		"autoprefixer": "^10.4.20",
 		"eslint": "^9.27.0",
 		"eslint-plugin-vue": "^10.1.0",
 		"postcss": "^8.4.47",
 		"tailwindcss": "^3.4.12",
-		"vite": "^5.4.1",
+		"vite": "^6.4.6",
 		"vite-bundle-analyzer": "^0.21.0"
 	},
 	"keywords": [
